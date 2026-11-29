@@ -1,0 +1,171 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    width: 100%;
+    background-color: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.calculator {
+    width: 350px;
+    height: 650px;
+    background-color: #000000;
+    border-radius: 35px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+}
+
+header {
+    width: 100%;
+    height: 220px;
+    flex-shrink: 0;
+    background-color: #000000;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    padding: 20px;
+}
+
+.expression {
+    color: #999999;
+    font-size: 22px;
+    font-weight: 300;
+    margin-bottom: 8px;
+}
+
+.result {
+    width: 100%;
+    max-width: 100%;
+    min-height: 55px;
+    display: block;
+    color: white;
+    font-size: 42px;
+    text-align: right;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: clip;
+    padding: 0 8px;
+    box-sizing: border-box;
+}
+
+main {
+    width: 100%;
+    height: 430px;
+    background-color: #000000;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+}
+
+.numbers {
+    width: 228px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.numbers > div {
+    display: flex;
+    flex-direction: row;
+    gap: 9px;
+}
+
+.operators {
+    width: 70px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+button {
+    width: 70px;
+    height: 70px;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 27px;
+    font-weight: 400;
+    color: #ffffff;
+    background-color: #333333;
+    cursor: pointer;
+    transition: filter 0.15s ease, transform 0.1s ease;
+}
+
+.nine,
+.eight,
+.seven,
+.six,
+.five,
+.four,
+.three,
+.two,
+.one,
+.zero,
+.dot {
+    background-color: #333333;
+    color: #ffffff;
+}
+
+.zero {
+    width: 149px;
+    border-radius: 40px;
+}
+
+.clear{
+    background-color: #A5A5A5;
+    color: #ff5f56;
+}
+.minus,
+.percentage {
+    background-color: #A5A5A5;
+    color: #000000;
+}
+
+.divide,
+.multiplication,
+.addition,
+.subtraction,
+.equal {
+    width: 70px;
+    height: 70px;
+    background-color: #FF9F0A;
+    color: #ffffff;
+}
+
+button:hover {
+    filter: brightness(1.2);
+}
+
+button:active {
+    transform: scale(0.94);
+    filter: brightness(1.4);
+}
+
+@media (max-width: 400px) {
+    .calculator {
+        transform: scale(0.9);
+    }
+}
+
+@media (max-height: 700px) {
+    .calculator {
+        transform: scale(0.85);
+    }
+}
